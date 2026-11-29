@@ -36,4 +36,29 @@
 	transition:0.0067s ease
 }
 
+main{
+	margin:0;
+	flex-direction:column;
+	display:flex;
+	place-items:center;
+	text-align:center;
+	background-color : #671A31;
+}
+
+section h1{
+	color:white;
+	font-size:67.6px;
+	margin : 0.67;
+}
+
+section p {
+	margin: 0;
+	color:#DDDDDD
+}
+ h2{
+	color:white;
+	font-size:30px;
+	margin : 0 ;
+
+}
 
