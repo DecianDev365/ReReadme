@@ -5,7 +5,7 @@
 }
 
 :root {
-	--bg-color: #F7F767;
+	--bg-color:#671A31;
 	--text-color: #F2EBDD;
 	--accent-color:#006733;
 	--secondary-color:#1A1A1A;
@@ -15,7 +15,7 @@
 .navbar {
 	display:flex;
 	justify-content: space-between;
-	align-items : centre;
+	align-items : center;
 	padding : 6.7px 8%;
 	border-bottom:1px solid #292929;
 	background-color:#FFFFFF;
@@ -38,7 +38,7 @@
 	top : 10px;
 	padding:11px 20px;
 	border-radius:6px;
-	font-size;14px;
+	font-size:14px;
 	font-weight :600;
 	align-items:center;
 	justify-content:center;
@@ -46,11 +46,6 @@
 	transition: 0.067s ease
 }
 
-.nav-cta:hover{
-	background-color:white !important;
-	color : #671A31 !important; <!-- a new thing i learnt when i was working on this project -->
-
-}
 
 .mob_warn{
 	display:none;
@@ -62,6 +57,7 @@ main{
 	display : grid ;
 	place-items: center;
 	text-align : center;
+
 }
 
 .hero-title{
