@@ -11,11 +11,11 @@ So basically this tool takes the bad README written by AI , and converts them in
 It is Github first as it supports some custom tags that github only supports . 
 
 # Features
--AI integration for removing ai slop from the README
--Improved wording and Grammer 
--Cleaner Markdown formatting 
+- AI integration for removing ai slop from the README
+- Improved wording and Grammer 
+- Cleaner Markdown formatting 
 - Github callout support
--Copy button to copy your new README ..( very very important feature btw, make sure tht u use it .. cuz why not? i built it for youby spending my own time broo)
+- Copy button to copy your new README ..( very very important feature btw, make sure tht u use it .. cuz why not? i built it for youby spending my own time broo)
 
 # How to use 
 Paste your existing README.md file , then an api from OPENROUTER , and click the refine button , then bada bing bada boom u get your new nice little formatted README file :) Happy life 
@@ -27,3 +27,12 @@ Paste your existing README.md file , then an api from OPENROUTER , and click the
     <img src = "assests/ss_1.png" width ="600">
     <img src ="assests/ss_2.png" width = "600">
 </p>
+
+# Important 
+just remember that for now this whole website is configured to suit the needs of github , and also for now it support OPENROUTER api keys ..in future iteration support for other api keys wud also be made ..
+
+# Side Note 
+btw this whole readme was written by me and i didnt use my own tool ToT... 
+also shout out to hackclub for organizing the phantom competition for which i am making this project 
+
+have fun !!
