@@ -129,7 +129,7 @@ main{
 body{
 	background-color: var(--bg-color)
 	color : var(--text-color);
-	font-family:Arial,fantasy;
+	font-family:sans-serif;<!-- choose this cuz i like the sans battle in deltarune -->
 	min-height:100vh;
 	display : flex;
 	flex-direction : column;
