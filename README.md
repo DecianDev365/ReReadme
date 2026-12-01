@@ -18,6 +18,7 @@ It is Github first as it supports some custom tags that github only supports .
 - Copy button to copy your new README ..( very very important feature btw, make sure tht u use it .. cuz why not? i built it for youby spending my own time broo)
 
 # How to use 
+This is a website which is live on https://deciandev365.github.io/ReReadme/ , so just click the link.
 Paste your existing README.md file , then an api from OPENROUTER , and click the refine button , then bada bing bada boom u get your new nice little formatted README file :) Happy life 
 
 # Preview
