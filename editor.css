@@ -83,15 +83,18 @@ section p {
 	gap:8px;
 }
 
-.outputSectn{
+.editor-section,
+#outputSectn{
 	display : flex;
-	flex-direction : column;
+	flex-direction : column ;
 	align-items : center ;
-	gap:0px;
+	gap:12px;
+	width : 100%
 }
 
 
-#readmeInput{
+#readmeInput,
+#outputTxt{
 	width:70%;
 	max-width : 800px;
 	height : 300px; 
@@ -100,15 +103,8 @@ section p {
 	box-sizing :  border-box;
 }
 
-#outputTxt{
-	width:70.67%;
-	max-width:8000px;
-	height : 300px;
-	padding : 10px 15px;
-	font-size : 16px;
-	box-sizing : border-box
-}
 
-<!-- if you have reached this part of the code , then lemme tell you something interesting about this code base , the thing is that this code base contains 67 a lot of times in the css file ,, cuz why not ? lets revive 67 !! ...#67@2026 -->
 
-<!-- like legit i didnt how to design ts , so i thought why not make all of 67 :)  -->
+/* if you have reached this part of the code , then lemme tell you something interesting about this code base , the thing is that this code base contains 67 a lot of times in the css file ,, cuz why not ? lets revive 67 !! ...#67@2026 */
+
+/* like legit i didnt how to design ts , so i thought why not make all of 67 :) */
