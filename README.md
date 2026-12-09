@@ -19,7 +19,8 @@ It is Github first as it supports some custom tags that github only supports .
 
 # How to use 
 This is a website which is live on https://deciandev365.github.io/ReReadme/ , so just click the link.
-Paste your existing README.md file , then an api from OPENROUTER , and click the refine button , then bada bing bada boom u get your new nice little formatted README file :) Happy life 
+Paste your existing README.md file , then an api from OPENROUTER , and click the refine button , then bada bing bada boom u get your new nice little formatted README file :) Happy life.
+(Also theres a easter egg in my website ; its just a text {Hint - its a great sportsman} )
 
 # Preview
 (i didnt want to post this ,, i wanted yalls to check the tool yourself , by visting the website , but ok ig )
@@ -34,6 +35,6 @@ just remember that for now this whole website is configured to suit the needs of
 
 # Side Note 
 btw this whole readme was written by me and i didnt use my own tool ToT... 
-also shout out to hackclub for organizing the phantom competition for which i am making this project 
+also shout out to hackclub for organizing the phantom competition for which i am making this project
 
 have fun !!
