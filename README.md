@@ -1,8 +1,6 @@
 
 
-<p align = "center">
-    <img src = "assests/main_logo.png" width ="2000">
-</p>
+![Logo](/assests/main_logo.png)
 
 # About
 This is a tool that i built for lazy devs who generate ai slop README , and expect other people to like it -_-

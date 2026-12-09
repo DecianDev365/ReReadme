@@ -66,7 +66,7 @@ main{
 	color:#671A11;
 	margin-bottom:18.67px;
 	width:100%;
-	text-align : center ; <!-- i didnt wanted to but , i used center for asthethics -->
+	text-align : center ; /* i didnt wanted to but , i used center for asthethics */
 }
 
 .hero-subs{
@@ -123,13 +123,12 @@ main{
 	display:block;
 	object-fit:cover;
 
-.mob_warn{
-	display:none;
-}
+
+
 body{
 	background-color: var(--bg-color)
 	color : var(--text-color);
-	font-family:sans-serif;<!-- choose this cuz i like the sans battle in deltarune -->
+	font-family:sans-serif;/* choose this cuz i like the sans battle in deltarune */
 	min-height:100vh;
 	display : flex;
 	flex-direction : column;
@@ -148,39 +147,10 @@ body{
 	}
 	.abt_vid{
 		flex:1;
-		display:flex;
+	display:flex;
 		justify-content:center;
 		align-items:center;
 	}
 
-	body > :not(.mob_warn){
-		display:none !important
-	}
-	.mob_warn{
-		display : flex;
-		position:fixed;
-		inset:0;
-		width:100vw;
-		height : 100vh;
-		background-color : #671A31;
-		color : white;
 
-		flex-direction : column;
-		justify-content:center;
-		align-items:center;
-		text-align:center;
-		padding : 30px;
-		z-index:9999;
-	}
-
-	.mob_warn h1{
-		font-size : 50px;
-		margin-bottom:20px;
-	}
-	.mob_warn p {
-		font-size:18px;
-		line-height:1.67;
-	}
-}
-<!-- the above @media and its responsiveness is a new thing i learnt --> 
 
