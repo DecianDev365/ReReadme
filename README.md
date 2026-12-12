@@ -30,6 +30,7 @@ Paste your existing README.md file , then an api from OPENROUTER , and click the
 
 # Important 
 just remember that for now this whole website is configured to suit the needs of github , and also for now it support OPENROUTER api keys ..in future iteration support for other api keys wud also be made ..
+For now this also doesnt support mobile ports , so be aware of that 
 
 # Side Note 
 btw this whole readme was written by me and i didnt use my own tool ToT... 
